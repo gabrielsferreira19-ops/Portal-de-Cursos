@@ -1,0 +1,41 @@
+{% extends 'alunos/base.html' %}
+
+{% block content %}
+
+<section class="container-fluid py-5">
+
+    <div class="container">
+
+        <div class="row g-4">
+            <aside class="col-lg-4">
+                <h2>
+                    Painel de gestão
+                   
+                </h2>
+                <a href="{% url 'alunos:painel_cursos' %}">
+                    Cursos
+                </a>
+            </aside>
+
+
+            <main class=" col-lg-8">
+                {% block painel_content %}
+
+                {% endblock %}
+
+            </main>
+        </div>
+    </div>
+
+</section>
+
+
+{% endblock %}<html xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"><head>
+<!--[if gte mso 9]><xml>
+<mso:CustomDocumentProperties>
+<mso:_ApprovalStatus msdt:dt="string">0</mso:_ApprovalStatus>
+<mso:_ApprovalAssignedTo msdt:dt="string"></mso:_ApprovalAssignedTo>
+<mso:_ApprovalRespondedBy msdt:dt="string"></mso:_ApprovalRespondedBy>
+</mso:CustomDocumentProperties>
+</xml><![endif]-->
+</head>
